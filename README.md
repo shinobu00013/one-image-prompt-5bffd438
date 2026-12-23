@@ -6,7 +6,8 @@
 
 A reusable image-generation prompt that works for any subject: the subject is
 caught mid-task beside a rain-streaked window in grey daylight, with worn wood
-around it and one forced concrete detail — a muddy bootprint on the floor.
+and quiet clutter around it. A second line forces one concrete detail that
+appears nowhere in the prompt itself: a damp glove left behind on the sill.
 The whole two-line entry stays within 140 characters.
 
 ## Run it

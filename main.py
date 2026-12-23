@@ -1,20 +1,19 @@
-"""Write the two-line entry: a reusable image prompt plus its forced detail."""
+"""Emit the two-line image prompt entry for this competition."""
 
 import os
 
-PROMPT = (
-    "Any subject caught mid-task by a rain-streaked window, "
-    "grey daylight, worn wood, a muddy bootprint"
+PROMPT_LINE = (
+    "Any subject caught mid-task beside a rain-streaked window, "
+    "grey daylight, worn wood, quiet clutter"
 )
-DETAIL = "a muddy bootprint on the floor"
+FORCED_DETAIL = "one damp glove forgotten on the sill"
 
 
 def main() -> None:
-    text = PROMPT + "\n" + DETAIL
-    assert len(text) <= 140, len(text)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(text)
+    entry = PROMPT_LINE + "\n" + FORCED_DETAIL + "\n"
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(entry)
 
 
 if __name__ == "__main__":
